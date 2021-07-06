@@ -69,7 +69,10 @@ Everything is now ready !
 ## 2. Create initial state
 ### Execution 
 * `cd Tools`
-* `create_pert_ensemble.sh`
+* edit namelist (pert_param.in)
+* `./create_paramSARG_ensemble.sh`
+### Description of the routines in Tools/src
+
 
 ## Launch analysis
 
