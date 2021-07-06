@@ -4,8 +4,6 @@ Welcome to the ENKSARG wiki!
 https://mycore.core-cloud.net/index.php/s/TSoc57lSsfYC3Qq
 # Repositories
 * Config    : store Makefiles configuration
-
-* ASSIM     : input files for Enkf
 * Tools     : sources for various stuff :perturbations of initial state...
 * Prep_Routines : obs formating
 * EnKF-MPI-Sarg : sources for Enkf
