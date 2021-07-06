@@ -35,9 +35,9 @@ Everything is now ready !
 ## Build observations
 ### Execution 
 * `cd Prep_Routines`
-*  ./prep_obs_sarg
+*  `./prep_obs_sarg`
 ### Description of the routines in Prep_Routines/src
-$ p_prep_obs_sarg.F90 : 
+* p_prep_obs_sarg.F90 : 
 
 ## Create initial state
 ### Execution 
