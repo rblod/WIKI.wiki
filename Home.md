@@ -33,9 +33,10 @@ Everything is now ready !
 ## Build observations
 ### Execution 
 * `cd Prep_Routines`
+* edit the namelist
 *  `./prep_obs_sarg`
 ### Description of the routines in Prep_Routines/src
-* p_prep_obs_sarg.F90 : read, format and write the date
+* p_prep_obs_sarg.F90 : read, format and write the data
 
 ## Create initial state
 ### Execution 
