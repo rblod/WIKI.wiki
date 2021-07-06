@@ -15,7 +15,7 @@ https://mycore.core-cloud.net/index.php/s/TSoc57lSsfYC3Qq
 ## Requirements
 * fortran compiler
 * netcdf [https://www.unidata.ucar.edu/software/netcdf](https://www.unidata.ucar.edu/software/netcdf)
-* fftw [http://www.fftw.org](http://www.fftw.org)
+* optional : fftw [http://www.fftw.org](http://www.fftw.org)
 
 ## Set up your environment
 * Create a file in ENKSARG/Config containing your compiler name, options and path for the libraries. You may start from an existing one
@@ -35,12 +35,12 @@ Everything is now ready !
 * `cd Prep_Routines`
 *  `./prep_obs_sarg`
 ### Description of the routines in Prep_Routines/src
-* p_prep_obs_sarg.F90 : 
+* p_prep_obs_sarg.F90 : read, format and write the date
 
 ## Create initial state
 ### Execution 
 * `cd Tools`
-* 'create_pert_ensemble.sh`
+* `create_pert_ensemble.sh`
 
 ## Launch analysis
 
