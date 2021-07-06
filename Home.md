@@ -33,8 +33,14 @@ Everything is now ready !
 # How to Use
 
 ## Build observations
+### Execution 
+* `cd Prep_Routines`
+*  ./prep_obs_sarg
+### Description of the routines in Prep_Routines/src
+$ p_prep_obs_sarg.F90 : 
 
-## Create initial state 
+## Create initial state
+### Execution 
 * `cd Tools`
 * 'create_pert_ensemble.sh`
 
