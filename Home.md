@@ -72,11 +72,20 @@ Everything is now ready !
 * edit namelist (pert_param.in)
 * `./create_paramSARG_ensemble.sh`
 ### Description of the routines in Tools/src
+* p_create_paramSARG_ensemble.F90 :
+* m_paramSARG_ensemble.F90 :
 
 
-## Launch analysis
+## 3. Launch analysis
+### Execution 
+* `cd EnKF-MPI-Sarg`
+* edit namelist (pert_param.in)
+* `./Enkf`
+### Description of the routines in EnKF-MPI-Sarg/src
+*  :
+*  :
 
-## Example of a full assimilation cycle
+## 4. Example of a full assimilation cycle
 * `cd Scripts`
 * `./cycle_assimilation 0 N` is the master script to cycle on several assimilation cycles. It takes as argument date_begin and date_end. To start, by convention we choose date_begin (=step_model) as 0. The numbering of obs (=step_obs) is the number of the model step plus one.
 * `./step_EnKF.sh date_begin step_model step_obs` performs one step in chaining the following operations
