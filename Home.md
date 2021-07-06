@@ -1,7 +1,5 @@
 Welcome to the ENKSARG wiki!
 
-# Some doc here :
-https://mycore.core-cloud.net/index.php/s/TSoc57lSsfYC3Qq
 # Repositories
 * Config    : store Makefiles configuration
 * Tools     : sources for various stuff :perturbations of initial state...
@@ -30,7 +28,7 @@ Everything is now ready !
 
 # How to Use
 
-## Build observations
+## 1. Build observations
 ### Execution 
 * `cd Prep_Routines`
 * edit the namelist
@@ -68,7 +66,7 @@ Everything is now ready !
 >   end type measurement
 
 
-## Create initial state
+## 2. Create initial state
 ### Execution 
 * `cd Tools`
 * `create_pert_ensemble.sh`
