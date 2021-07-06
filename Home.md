@@ -72,7 +72,7 @@ Everything is now ready !
 * edit namelist (pert_param.in)
 * `./create_paramSARG_ensemble.sh`
 ### Description of the routines in Tools/src
-* p_create_paramSARG_ensemble.F90 : main program, read an initial file, call perturabtions on the size of the ensemble N and write N members
+* p_create_paramSARG_ensemble.F90 : main program, read an initial file, call perturabtions on the size of the ensemble N (for initial state and parameters),  and write N members
 * m_paramSARG_ensemble.F90 :
 
 
