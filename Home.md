@@ -18,7 +18,7 @@ Welcome to the ENKSARG wiki!
 ## Set up your environment
 * Create a file in ENKSARG/Config containing your compiler name, options and path for the libraries. You may start from an existing one
 * Copy or link this file as OPTIBAT/make.inc
-* Edit seth_path.sh 
+* Edit seth_path.sh (to be changed)
    * Configure the path to use if needed (default values are ok). 
    * Change the assimilation informations if needed. 
    
@@ -33,6 +33,10 @@ Everything is now ready !
 * `cd Prep_Routines`
 * edit the namelist
 *  `./prep_obs_sarg`
+### Output
+* observations.uf : binary file of data (new format) used by Enkf
+* observations-SARGC.nc : observations 1D (new format) in netcdf used by Enkf for diagnostic
+* Observations_2D.nc : optional file with observation in2D
 ### Description of the routines in Prep_Routines/src
 * p_prep_obs_sarg.F90 : read, format and write the data
 ### Data format :
